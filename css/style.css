@@ -19,9 +19,9 @@ ul { list-style: none; }
   --surface-2: #191924;
   --border: #24243a;
   --border-glow: #3a3a66;
-  --text: #e6e6f0;
-  --text-dim: #9a9ab5;
-  --text-faint: #6b6b85;
+  --text: #ffffff;
+  --text-dim: #ffffff;
+  --text-faint: #ffffff;
   --accent: #00f0ff;
   --accent-2: #a855f7;
   --accent-glow: rgba(0, 240, 255, 0.35);
