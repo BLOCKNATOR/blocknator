@@ -136,22 +136,11 @@
   }
 
   function detectLang() {
+    // English is the global default. A visitor's explicit saved choice wins.
     try {
       const saved = localStorage.getItem(LANG_STORAGE_KEY);
       if (saved && isValidLang(saved)) return saved;
     } catch (_) { /* storage blocked */ }
-
-    const candidates = [];
-    if (navigator.languages && navigator.languages.length) {
-      candidates.push.apply(candidates, navigator.languages);
-    }
-    if (navigator.language) candidates.push(navigator.language);
-
-    for (let i = 0; i < candidates.length; i++) {
-      const raw = String(candidates[i] || '').toLowerCase();
-      const primary = raw.split('-')[0];
-      if (isValidLang(primary)) return primary;
-    }
     return 'en';
   }
 
