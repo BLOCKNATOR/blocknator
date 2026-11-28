@@ -292,7 +292,7 @@ body {
 .hero-desc {
   max-width: 620px;
   margin: 26px auto 0;
-  color: var(--text-dim);
+  color: #ffffff;
   font-size: 0.98rem;
 }
 .hero-actions {
@@ -370,7 +370,7 @@ body {
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
   border-radius: 2px;
 }
-.section-head p { color: var(--text-dim); margin-top: 14px; max-width: 620px; }
+.section-head p { color: #ffffff; margin-top: 14px; max-width: 620px; }
 
 /* ---------- GALLERY ---------- */
 .gallery-grid {
@@ -447,7 +447,7 @@ body {
 }
 .card-chain .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
 .card-desc {
-  color: var(--text-faint);
+  color: #ffffff;
   font-size: 0.85rem;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -689,7 +689,7 @@ body {
   color: var(--text-dim); border: 1px solid var(--border);
   padding: 4px 10px; border-radius: 999px; margin-top: 6px;
 }
-.m-desc { color: var(--text-dim); font-size: 0.92rem; margin-block: 18px; }
+.m-desc { color: #ffffff; font-size: 0.92rem; margin-block: 18px; }
 .m-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
